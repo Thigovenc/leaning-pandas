@@ -1,0 +1,2 @@
+Utilize o comando "pip freeze > requirements.txt", para criar um arquivo txt com todas as dependencias do seu .venv.
+Utilize o comando "pip install -r requirements.txt" para instalar todas as dependencias do seu .venv. 
